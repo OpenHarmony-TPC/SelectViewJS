@@ -1,0 +1,23 @@
+<div class="container">
+    <div class="header">
+        <div class="label">
+            <input type="text" placeholder="搜索" value='' onchange="searchData" />
+        </div>
+    </div>
+<!-- 内容区域 -->
+    <list  >
+        <list-item class="dl" for="{{list}}" id="{{ $item.firstLetter !== '#' ?  $item.firstLetter : 'last' }}" key="firstLetter">
+            <text class="dt">{{$item.firstLetter}}</text >
+            <div class="dd" for="{{ $item.list }}">
+                <text class="span">{{ $item.desc }}</text>
+            </div>
+        </list-item>
+    </list>
+<!-- 侧边导航 -->
+<!--    <div class="sub_nav" id="subNav" catchtouchstart="subTouchStart" catchtouchmove="subTouchMove" catchtouchend="subTouchEnd">-->
+<!--        <div class="option" for="{{ list }}" data-firstLetter="{{ $item.firstLetter }}" key="firstLetter">-->
+<!--            {{ $item.firstLetter }}-->
+<!--            <div class="max {{ $item.firstLetter ===  scrollIntoView && subNavHint ? 'show' : '' }}" data-desc="{{ $item.firstLetter }}"></div>-->
+<!--        </div>-->
+<!--    </div>-->
+</div>

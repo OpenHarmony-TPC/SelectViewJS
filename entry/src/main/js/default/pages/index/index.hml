@@ -1,0 +1,2 @@
+<element name='select-view' src='../../pages/tools/index.hml'></element>
+<select-view data="{{ list }}" attr="desc"></select-view>
